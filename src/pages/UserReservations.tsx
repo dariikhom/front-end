@@ -102,7 +102,7 @@ const UserReservations = () => {
       <div className="border-b border-border bg-card">
         <div className="container mx-auto px-4 py-6">
           <div className="flex items-center gap-4">
-            <Button variant="ghost" onClick={() => navigate("/profile")}>
+            <Button variant="ghost" onClick={() => navigate("/")}>
               <ArrowLeft className="h-5 w-5 mr-2" />
               Назад
             </Button>
